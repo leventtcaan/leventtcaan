@@ -12,7 +12,7 @@
   <rect x="1" y="1" width="998" height="448" rx="16" fill="#f2f0e9" stroke="#101113" stroke-opacity=".2"/>
   <text x="38" y="43" class="mono" font-size="12" font-weight="700" letter-spacing="1.7" fill="#101113">LIVE ENGINEERING SIGNAL</text>
   <circle cx="274" cy="39" r="5" fill="#c8ff3d" stroke="#101113" stroke-width="1"/>
-  <text x="962" y="43" class="mono" font-size="10" letter-spacing="1.3" text-anchor="end" fill="#4c4e52">AUTO-REFRESHED / 2026-12-17</text>
+  <text x="962" y="43" class="mono" font-size="10" letter-spacing="1.3" text-anchor="end" fill="#4c4e52">AUTO-REFRESHED / 2026-12-18</text>
   <path d="M0 63H1000" stroke="#101113" stroke-opacity=".14"/>
 
   
@@ -46,22 +46,22 @@
 
   <text x="52" y="217" class="mono" font-size="10" font-weight="700" letter-spacing="1.4" fill="#101113">PUBLIC CODE FOOTPRINT / LANGUAGE BYTES</text>
   <clipPath id="stackClip"><rect x="52" y="242" width="896" height="18" rx="9"/></clipPath>
-  <g clip-path="url(#stackClip)"><rect x="52.0" y="242" width="434.4" height="18" fill="#3178c6"/><rect x="486.4" y="242" width="276.0" height="18" fill="#e76f00"/><rect x="762.4" y="242" width="93.6" height="18" fill="#3776ab"/><rect x="856.1" y="242" width="41.8" height="18" fill="#da5b0b"/><rect x="897.9" y="242" width="35.4" height="18" fill="#e34c26"/><rect x="933.3" y="242" width="14.7" height="18" fill="#178600"/></g>
+  <g clip-path="url(#stackClip)"><rect x="52.0" y="242" width="433.3" height="18" fill="#3178c6"/><rect x="485.3" y="242" width="275.0" height="18" fill="#e76f00"/><rect x="760.4" y="242" width="93.3" height="18" fill="#3776ab"/><rect x="853.7" y="242" width="41.7" height="18" fill="#da5b0b"/><rect x="895.3" y="242" width="35.2" height="18" fill="#e34c26"/><rect x="930.6" y="242" width="17.4" height="18" fill="#f1e05a"/></g>
   
     <g transform="translate(55 295)">
       <circle cx="6" cy="-4" r="6" fill="#3178c6"/>
       <text x="22" y="0" class="lang">TypeScript</text>
-      <text x="250" y="0" class="percent" text-anchor="end">48.5%</text>
+      <text x="250" y="0" class="percent" text-anchor="end">48.4%</text>
     </g>
     <g transform="translate(347 295)">
       <circle cx="6" cy="-4" r="6" fill="#e76f00"/>
       <text x="22" y="0" class="lang">Java</text>
-      <text x="250" y="0" class="percent" text-anchor="end">30.8%</text>
+      <text x="250" y="0" class="percent" text-anchor="end">30.7%</text>
     </g>
     <g transform="translate(639 295)">
       <circle cx="6" cy="-4" r="6" fill="#3776ab"/>
       <text x="22" y="0" class="lang">Python</text>
-      <text x="250" y="0" class="percent" text-anchor="end">10.5%</text>
+      <text x="250" y="0" class="percent" text-anchor="end">10.4%</text>
     </g>
     <g transform="translate(55 333)">
       <circle cx="6" cy="-4" r="6" fill="#da5b0b"/>
@@ -74,8 +74,8 @@
       <text x="250" y="0" class="percent" text-anchor="end">3.9%</text>
     </g>
     <g transform="translate(639 333)">
-      <circle cx="6" cy="-4" r="6" fill="#178600"/>
-      <text x="22" y="0" class="lang">C#</text>
+      <circle cx="6" cy="-4" r="6" fill="#f1e05a"/>
+      <text x="22" y="0" class="lang">JavaScript</text>
       <text x="250" y="0" class="percent" text-anchor="end">0.5%</text>
     </g>
 
